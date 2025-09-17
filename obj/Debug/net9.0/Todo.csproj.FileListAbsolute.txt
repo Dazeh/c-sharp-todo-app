@@ -1,0 +1,14 @@
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/bin/Debug/net9.0/Todo
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/bin/Debug/net9.0/Todo.deps.json
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/bin/Debug/net9.0/Todo.runtimeconfig.json
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/bin/Debug/net9.0/Todo.dll
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/bin/Debug/net9.0/Todo.pdb
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/Todo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/Todo.AssemblyInfoInputs.cache
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/Todo.AssemblyInfo.cs
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/Todo.csproj.CoreCompileInputs.cache
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/Todo.dll
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/refint/Todo.dll
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/Todo.pdb
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/Todo.genruntimeconfig.cache
+/Users/dessieowens/RiderProjects/ConsoleApp2/Todo/obj/Debug/net9.0/ref/Todo.dll
